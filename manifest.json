@@ -1,0 +1,25 @@
+{
+  "name": "FS ELÉTRICA — QDC & Unifilar",
+  "short_name": "FS ELÉTRICA",
+  "description": "Gerador de QDC, Unifilar, Simulador NBR 5444 e Calculadora NBR 5410 da FS ELÉTRICA.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1626",
+  "theme_color": "#0b1626",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
